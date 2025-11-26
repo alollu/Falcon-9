@@ -1,6 +1,6 @@
 # Falcon-9
 
-En este proyecto final, predeciremos si la primera etapa del Falcon 9 aterrizará con éxito.
+En este proyecto, los datos de lanzamiento de SpaceX se recopilaron programáticamente mediante la API REST oficial de SpaceX. Enviamos solicitudes HTTP GET para recuperar información estructurada sobre lanzamientos, cohetes, cargas útiles y plataformas de lanzamiento. Cada respuesta de la API devolvió datos JSON, que analizamos y combinamos en un único conjunto de datos. Este método garantizó información precisa y actualizada, obtenida directamente de los sistemas backend de SpaceX, lo que hizo que el conjunto de datos fuera fiable para su posterior análisis, visualización y construcción de modelos.
 
 ## Tabla de Contenidos
 - [Descripción](#descripción)
